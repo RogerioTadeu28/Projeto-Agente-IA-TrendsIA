@@ -1,0 +1,21 @@
+# Ambiente virtual
+.venv/
+
+# Credenciais
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Testes
+.pytest_cache/
+
+# Logs
+logs/*.log
+
+# Configurações locais
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
